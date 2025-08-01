@@ -1,0 +1,30 @@
+@import "./mixins/_buttons";
+@import "./mixins/_texts";
+
+.btn {
+  &.disabled,
+  &[disabled],
+  fieldset[disabled] & {
+    &,
+    &:hover,
+    &:focus,
+    &.focus,
+    &:active,
+    &.active {
+      color: rgba($body-color, 0.16);
+      background: rgba($body-color, 0.16);
+      box-shadow: none;
+      outline: 0;
+      border-color: rgba($body-color, 0.16);
+    }
+  }
+}
+@each $color, $value in $gradient-background {
+  .btn-gradient-#{$color} {
+    @include button-gradient-variant($color, $body-color, $value, $color);
+  }
+
+  .text-gradient-#{$color} {
+    @include text-gradient-variant($value);
+  }
+}

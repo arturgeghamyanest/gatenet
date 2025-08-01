@@ -1,0 +1,13 @@
+#import "./stakingFragment.gql"
+#import "./compoundDepositFragment.gql"
+
+query ALL_STAKINGS_QUERY($user: String!, $sender: String!) {
+    
+    compoundDeposits(where: {sender: $sender} ) {
+      ...CompoundDepositFields
+    }
+    stakings(where: {user: $user} ){
+      ...StakingFields
+    }
+  }
+

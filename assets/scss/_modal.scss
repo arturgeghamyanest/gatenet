@@ -1,0 +1,76 @@
+.modal {
+  background-color: rgba(6, 4, 14, 0.8);
+  overflow: hidden;
+  height: 0;
+  width: 0;
+  display: block;
+  opacity: 0;
+  z-index: 9999;
+  &-dialog {
+    width: 90%;
+    @include media-breakpoint-up(sm) {
+      min-width: 512px;
+    }
+  }
+
+  &-content {
+    box-shadow: 0 10px 84px rgba(99, 60, 247, 0.16);
+    border-radius: 20px;
+    min-height: 248px;
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  &-title {
+    font-weight: 600;
+    font-size: 16px;
+    @include media-breakpoint-up(md) {
+      font-size: 20px;
+    }
+  }
+
+  .btn-close {
+    width: 24px;
+    top: 30px;
+    right: 30px;
+    background: transparent;
+    @include media-breakpoint-up(sm) {
+      right: 31px;
+    }
+    &:focus {
+      box-shadow: none;
+    }
+  }
+
+  &.show {
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+    transition: opacity 0.2s;
+
+    .modal-content {
+      opacity: 1;
+      transform: scale(1);
+      transition: transform 0.4s, opacity 0.5s;
+    }
+  }
+
+  &-button {
+    padding: 15px 0;
+    font-weight: 600;
+    font-size: $font-size-sm;
+    margin-top: 40px;
+  }
+}
+
+.loading-icon {
+  animation: rotate 1s linear infinite;
+}
+@keyframes rotate {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}

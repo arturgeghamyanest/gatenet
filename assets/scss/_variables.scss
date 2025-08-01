@@ -1,0 +1,79 @@
+$enable-negative-margins: true;
+
+$font-family-sans-serif: "Montserrat" !default;
+
+$height-header: 64px;
+$height-footer: 64px;
+
+$navbar-padding-y: 0;
+$navbar-brand-padding-y: 0;
+$nav-link-padding-y: 0;
+
+// font size
+$font-size-base: 14px;
+$font-size-sm: 18px;
+$font-size-lg: 24px;
+
+// border radius
+$border-radius-sm: 8px;
+$border-radius-lg: 24px;
+$border-radius: 16px;
+$border-radius-pill: 102px;
+
+$table-border-color: rgba(#fff, 0.3);
+// theme colors
+$body-bg: #0e1757;
+$body-color: #fff;
+$primary: #c550e4;
+$secondary: #6049f7;
+$success: #49cc9a;
+$orange: #ffac33;
+$green: #8feccf;
+$dark: #0e1757;
+$light: #e7e8ee;
+
+$theme-colors: (
+  "body-color": $body-color,
+  "body-bg": $body-bg,
+  "primary": $primary,
+  "secondary": $secondary,
+  "success": $success,
+  "orange": $orange,
+  "dark": $dark,
+  "light": $light,
+  "green": $green
+);
+
+$primary-gradient: linear-gradient(
+  93.55deg,
+  $primary 5.77%,
+  $secondary 132.84%
+);
+
+$gradient-background: (
+  "primary": $primary-gradient,
+);
+
+// grid section
+$grid-gutter-width: 2rem;
+
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1440px,
+  xxxl: 1920px,
+);
+
+$container-max-widths: (
+  sm: 500px,
+  md: 600px,
+  lg: 800px,
+  xl: 980px,
+  xxl: 1200px,
+  xxxl: 1568px,
+);
+
+@import "./_utilities";

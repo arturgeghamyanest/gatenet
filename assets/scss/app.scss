@@ -1,0 +1,222 @@
+@import "./variables";
+@import "~bootstrap/scss/bootstrap";
+@import "~animate.css/animate";
+
+@import "./_gradients";
+@import "./_modal";
+@import "./_dropdown-toggle";
+
+html,
+body,
+#__nuxt,
+#__layout {
+  height: 100%;
+  overflow: hidden;
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+#app {
+  height: 100%;
+  width: 100%;
+  min-height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+  scroll-behavior: smooth;
+  font-family: "Montserrat", sans-serif;
+}
+
+.btn {
+  @extend %none-focus;
+
+  &-gradient-primary {
+    width: 210px;
+    border-radius: $border-radius-lg;
+    background-size: calc(100% + 2px);
+    &:active {
+      border-color: $primary !important;
+      background: linear-gradient(
+        93.55deg,
+        rgba($primary, 0.6) 5.77%,
+        rgba($secondary, 0.6) 132.84%
+      ) !important;
+    }
+  }
+
+  &-outline {
+    &:active {
+      border-color: $body-bg !important;
+      background: $body-bg !important;
+    }
+    &-secondary {
+      &:hover {
+        color: $body-color !important;
+      }
+    }
+  }
+}
+button {
+  &.disabled,
+  &[disabled] {
+    background: #1f1b3d !important;
+    color: #fff;
+  }
+}
+input[type="text"] {
+  background-color: rgba($body-bg, 0.04);
+}
+
+.disabled,
+[disabled] {
+  pointer-events: none;
+}
+
+.modal {
+  overflow: hidden;
+  height: 0;
+  width: 0;
+  display: block;
+  opacity: 0;
+
+  &-content {
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(96, 73, 247, 0.08);
+    border-radius: 20px;
+  }
+  &-header {
+    border-bottom: none;
+    margin-bottom: 25px;
+  }
+  .btn-close {
+    position: absolute;
+    right: 37px;
+    top: 42px;
+    padding: 0;
+    width: 13px;
+    height: 13px;
+  }
+  &-dialog {
+    &-centered {
+      width: 90%;
+      @include media-breakpoint-up(xl) {
+        max-width: 512px;
+      }
+    }
+  }
+  &.show {
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+    transition: opacity 0.2s;
+
+    .modal-content {
+      opacity: 1;
+      transform: scale(1);
+      transition: transform 0.4s, opacity 0.5s;
+    }
+  }
+}
+
+.section {
+  padding: 30px 0;
+  margin-bottom: 32px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  @include media-breakpoint-up(md) {
+    border-radius: $border-radius-lg;
+    padding: 32px 64px;
+    margin-bottom: 32px;
+  }
+
+  &-closed {
+    margin-bottom: 80px;
+    @include media-breakpoint-down(lg) {
+      margin-bottom: 126px;
+    }
+  }
+
+  &:nth-child(3) {
+    margin-bottom: 90px;
+  }
+
+  &-title {
+    font-size: $font-size-lg;
+    @include media-breakpoint-up(md) {
+      font-size: 32px;
+    }
+  }
+  &-card {
+    height: 509px;
+    background: $body-bg;
+    margin-bottom: 65px;
+    box-shadow: 0 8px 24px rgb(96 73 247 / 4%);
+    border-radius: $border-radius-sm;
+    &-title {
+      font-size: 20px;
+      @include media-breakpoint-up(md) {
+        font-size: $font-size-lg;
+      }
+    }
+  }
+}
+
+.form-control {
+  @extend %none-focus;
+}
+
+%none-focus {
+  &:focus {
+    outline: 0;
+    box-shadow: none;
+  }
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey;
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba($secondary, 0.6);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: $secondary;
+}
+.table {
+  td,
+  th {
+    text-align: center;
+  }
+  tr {
+    td,
+    th {
+      &:first-child {
+        text-align: center;
+        @include media-breakpoint-up(lg) {
+          text-align: left !important;
+          padding-left: 66px;
+        }
+      }
+      &:last-child {
+        text-align: center;
+      }
+    }
+  }
+}
+.walletconnect-qrcode__base {
+  background-color: transparent !important;
+}
+
+.walletconnect-modal__mobile__toggle a {
+  color: rgba(60, 66, 82, 0.6) !important;
+}

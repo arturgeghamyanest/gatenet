@@ -1,0 +1,7 @@
+fragment StakingFields on Staking {
+    id
+    txName
+    amount
+    user
+    time
+}

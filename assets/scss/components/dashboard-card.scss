@@ -1,0 +1,43 @@
+.card {
+  margin-right: 38px;
+  // margin-top: 48px;
+  // margin-bottom: -15px;
+  background: $body-bg;
+  border: none;
+  border-radius: $border-radius;
+  height: auto;
+
+  @include media-breakpoint-up(sm) {
+    height: calc(100% - 48px);
+    // margin-bottom: 0;
+  }
+  // @include media-breakpoint-up(xxl) {
+  //   // margin-top: 46px;
+  //   height: calc(100% - 46px);
+  // }
+  &:last-child {
+    margin-right: 0;
+  }
+  &:nth-child(1n + 3) {
+    border: 2px solid rgba(101, 107, 147, 0.5);
+  }
+  &-price {
+    font-size: 22px;
+  }
+  &-header {
+    border-radius: 16px 16px 0 0;
+    padding: 26px;
+
+    @include media-breakpoint-up(sm) {
+      border-radius: 14px 14px 0 0;
+    }
+  }
+  &-title {
+    margin-bottom: 16px;
+    font-size: $font-size-sm;
+
+    @include media-breakpoint-up(sm) {
+      margin-bottom: 18px;
+    }
+  }
+}

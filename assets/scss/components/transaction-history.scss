@@ -1,0 +1,31 @@
+.reward {
+  &-history {
+    background: #262e68;
+    box-sizing: border-box;
+    border-radius: $border-radius-sm;
+    margin-top: 46px;
+    margin-bottom: 31px;
+    max-height: 695px;
+    overflow-y: auto;
+    &-title {
+      background: $body-bg;
+      border-radius: 8px 8px 0 0;
+      border-style: hidden;
+    }
+  }
+  &-title {
+    padding: 27px 24px;
+    font-size: $font-size-sm;
+    opacity: 0.5;
+    @include media-breakpoint-up(lg) {
+      padding: 27px 88px;
+    }
+  }
+}
+table {
+  overflow: hidden;
+
+  tbody {
+    border: 2px solid rgba(#fff, 0.05);
+  }
+}

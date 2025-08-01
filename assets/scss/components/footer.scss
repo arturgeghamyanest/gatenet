@@ -1,0 +1,46 @@
+.footer {
+  background: rgba(255, 255, 255, 0.07);
+  margin-top: -54px;
+  padding: 32px 0 24px;
+  @include media-breakpoint-up(md) {
+    margin-top: 10px;
+  }
+  &-section {
+    width: 100%;
+    color: #bcbed0;
+    margin: 0 auto;
+    @include media-breakpoint-up(md) {
+      width: 70%;
+      margin-top: 10px;
+    }
+
+    &-list {
+      list-style: none;
+      &:first-child {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    }
+    &-text {
+      text-decoration: none;
+      &:hover {
+        text-decoration: underline;
+        color: #fff !important;
+      }
+    }
+  }
+  &-copyright {
+    font-size: $font-size-base;
+    margin-top: 24px;
+    color: #737799;
+  }
+  &-logo {
+    padding-bottom: 80px;
+    padding-left: 0;
+    margin-top: 48px;
+    @include media-breakpoint-up(xl) {
+      margin-top: 0;
+      padding-bottom: 0;
+      padding-left: 60px;
+    }
+  }
+}

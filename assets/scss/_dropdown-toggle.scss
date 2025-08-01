@@ -1,0 +1,69 @@
+.vs {
+  &__dropdown {
+    &-toggle {
+      border: 0 !important;
+      padding: 0;
+      display: flex;
+      width: 155px;
+      cursor: pointer;
+      justify-content: center;
+    }
+    &-menu {
+      position: absolute;
+      background-color: #0b1347;
+      width: 155px;
+      top: -17px;
+      padding: 64px 10px 4px;
+      right: 0;
+      border-radius: 20px;
+      z-index: 2;
+    }
+    &-option {
+      margin-bottom: 12px;
+      text-align: center;
+      list-style: none;
+      line-height: 18px;
+      cursor: pointer;
+      border-radius: 20px;
+
+      & .bg-opacity-0 {
+        border-radius: 20px;
+        padding: 6px 0;
+      }
+
+      &--selected,
+      &--highlight,
+      &:hover {
+        & .bg-opacity-0 {
+          --bs-bg-opacity: 1 !important;
+        }
+      }
+    }
+  }
+  &__select {
+    position: relative;
+  }
+  &__selected {
+    margin: 0;
+
+    &,
+    &-options {
+      width: 100%;
+      padding: 0;
+      z-index: 3;
+    }
+  }
+
+  &__actions {
+    display: none;
+  }
+  &__search {
+    opacity: 0;
+    position: absolute;
+  }
+  &--open {
+    & .arrow-circle {
+      transform: rotate(180deg);
+    }
+  }
+}

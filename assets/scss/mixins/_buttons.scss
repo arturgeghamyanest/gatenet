@@ -1,0 +1,23 @@
+@mixin button-gradient-variant($colorName, $color, $background, $shadow-color) {
+  background: $background;
+  border-color: transparent;
+  position: relative;
+  &,
+  & .text-gradient-#{$colorName} {
+    transition: 0.2s;
+  }
+  &:hover {
+    &,
+    & .text-gradient-#{$colorName} {
+      box-shadow: 0 12px 32px -14px $primary;
+    }
+  }
+  &:active,
+  &:focus,
+  &.active,
+  .open > &.dropdown-toggle {
+    // box-shadow: 0 0 0 0.25rem map-get($theme-colors, $shadow-color) + #{"40"};
+    box-shadow: unset;
+    border-color: $primary;
+  }
+}

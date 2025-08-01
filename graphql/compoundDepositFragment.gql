@@ -1,0 +1,6 @@
+fragment CompoundDepositFields on CompoundDeposit {
+    id
+    sender
+    amount
+    time
+}
